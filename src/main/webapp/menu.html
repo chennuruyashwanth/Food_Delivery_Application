@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Menu</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* Header */
+
+.header{
+    background:#fc8019;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.header h1{
+    margin-bottom:8px;
+}
+
+.header p{
+    font-size:14px;
+}
+
+/* Menu Section */
+
+.menu-container{
+    width:90%;
+    margin:30px auto;
+}
+
+.menu-container h2{
+    margin-bottom:20px;
+    color:#333;
+}
+
+.menu-card{
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.menu-info{
+    flex:1;
+}
+
+.food-type{
+    color:green;
+    font-size:18px;
+    margin-bottom:5px;
+}
+
+.menu-name{
+    font-size:22px;
+    font-weight:bold;
+    color:#333;
+}
+
+.rating{
+    color:#0f8a65;
+    margin:8px 0;
+    font-weight:bold;
+}
+
+.description{
+    color:#666;
+    margin:10px 0;
+    line-height:1.5;
+}
+
+.price{
+    font-size:18px;
+    font-weight:bold;
+    color:#222;
+}
+
+.menu-image{
+    width:180px;
+    text-align:center;
+    position:relative;
+}
+
+.menu-image img{
+    width:160px;
+    height:140px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.add-btn{
+    position:absolute;
+    bottom:-10px;
+    left:50%;
+    transform:translateX(-50%);
+    background:white;
+    color:#60b246;
+    border:1px solid #60b246;
+    padding:10px 25px;
+    font-weight:bold;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.add-btn:hover{
+    background:#60b246;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Paradise Biryani</h1>
+    <p>Biryani • North Indian • Chinese</p>
+</div>
+
+<div class="menu-container">
+
+<h2>Recommended</h2>
+
+<!-- Card 1 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🟢 Veg</div>
+        <div class="menu-name">Paneer Butter Masala</div>
+        <div class="rating">⭐ 4.5</div>
+        <div class="price">₹249</div>
+        <div class="description">
+            Creamy tomato gravy with soft paneer cubes.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 2 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🔴 Non-Veg</div>
+        <div class="menu-name">Chicken Dum Biryani</div>
+        <div class="rating">⭐ 4.8</div>
+        <div class="price">₹299</div>
+        <div class="description">
+            Hyderabadi-style dum biryani with spicy chicken.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 3 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🟢 Veg</div>
+        <div class="menu-name">Masala Dosa</div>
+        <div class="rating">⭐ 4.4</div>
+        <div class="price">₹120</div>
+        <div class="description">
+            Crispy dosa stuffed with potato masala.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 4 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🔴 Non-Veg</div>
+        <div class="menu-name">Chicken 65</div>
+        <div class="rating">⭐ 4.7</div>
+        <div class="price">₹199</div>
+        <div class="description">
+            Deep-fried spicy chicken starter.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 5 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🟢 Veg</div>
+        <div class="menu-name">Veg Fried Rice</div>
+        <div class="rating">⭐ 4.3</div>
+        <div class="price">₹179</div>
+        <div class="description">
+            Rice tossed with fresh vegetables and sauces.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 6 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🔴 Non-Veg</div>
+        <div class="menu-name">Butter Chicken</div>
+        <div class="rating">⭐ 4.8</div>
+        <div class="price">₹280</div>
+        <div class="description">
+            Rich creamy curry with tender chicken pieces.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 7 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🟢 Veg</div>
+        <div class="menu-name">Paneer Tikka</div>
+        <div class="rating">⭐ 4.6</div>
+        <div class="price">₹229</div>
+        <div class="description">
+            Grilled paneer cubes with Indian spices.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1596797038530-2c107aaec8b2">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 8 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🔴 Non-Veg</div>
+        <div class="menu-name">Chicken Fried Rice</div>
+        <div class="rating">⭐ 4.5</div>
+        <div class="price">₹220</div>
+        <div class="description">
+            Delicious fried rice loaded with chicken.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 9 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🟢 Veg</div>
+        <div class="menu-name">Veg Momos</div>
+        <div class="rating">⭐ 4.2</div>
+        <div class="price">₹149</div>
+        <div class="description">
+            Steamed dumplings served with spicy chutney.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1626804475297-41608ea09aeb">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+<!-- Card 10 -->
+<div class="menu-card">
+    <div class="menu-info">
+        <div class="food-type">🔴 Non-Veg</div>
+        <div class="menu-name">Mutton Biryani</div>
+        <div class="rating">⭐ 4.9</div>
+        <div class="price">₹349</div>
+        <div class="description">
+            Premium biryani cooked with tender mutton.
+        </div>
+    </div>
+
+    <div class="menu-image">
+        <img src="https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd">
+        <button class="add-btn">ADD</button>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>
